@@ -10,4 +10,4 @@ There are 3 major components:
 
 See Architecture Diagram:
 
-[[https://github.com/gonuco/aion_dashboard/blob/release/docs/app-architecture.png|alt=architecture]]
+[[https://github.com/aionnetwork/aion_explorer/blob/master/docs/app-architecture.png|alt=architecture]]
