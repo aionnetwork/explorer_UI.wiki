@@ -12,7 +12,7 @@
 
 ## Active Deployments:
 
-### Conquest Testnet
+### Conquest Testnet (Deprecated)
 * Last Deployment Date: 18.06.30
 * Branch: https://github.com/aionnetwork/aion_explorer/tree/explorer-v3
 * Commit: https://github.com/aionnetwork/aion_explorer/commit/f34634bf61761832a014e2b9f8c8d01b75d3bae9
