@@ -1,10 +1,11 @@
-## MVP Features:
+## Features:
 
 1. See high-level statistics about the Aion network
 2. Real-time list of blocks and transactions
-3. List and detail retrieval of blocks, accounts & transactions
+3. List and detail retrieval of blocks, accounts, contracts, tokens & transactions.
+4. Search for blocks, accounts, contracts, tokens & transactions.
+5. See graphs showing different historical activities on the blockchain.
 
-[Explore the wiki for technical documentation and to start developing!](https://github.com/aionnetwork/aion_explorer/wiki)
 
 ## Deployment Strategy:
 * For each major release and bugfix, create a release documenting branch built from, release date and environment deployed to for versioning and tagging.
